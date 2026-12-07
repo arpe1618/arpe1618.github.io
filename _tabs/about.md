@@ -57,7 +57,7 @@ Reported a blind SSRF in the cache freshness check that bypassed the Docker egre
 
 ### Crawl4AI — Browser Context Isolation Failure / Cross-Client Data Leakage
 
-Reported a browser context isolation failure in the Docker API server, allowing cookies and site storage to leak between API clients. Fixed in `0.9.6` and published as `GHSA-9xxj-3r64-qw54`.
+Reported a browser context isolation failure in the Docker API server, allowing cookies and site storage to leak between API clients. Fixed in `0.9.6` and published as `GHSA-9xxj-3r64-qw54`, `CVE-2026-145591`.
 
 [Security advisory](https://github.com/unclecode/crawl4ai/security/advisories/GHSA-9xxj-3r64-qw54)
 
