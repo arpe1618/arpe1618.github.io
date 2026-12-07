@@ -44,6 +44,12 @@ They fixed in `1.3.0`.
 
 ## @ Open Source Contributions
 
+### Linux Kernel KSMBD — Remote Use-After-Free 
+
+Reported a remotely triggerable use-after-free in the KSMBD SMB2 CREATE ACL path caused by unsafe parent dentry lifetime handling. Fixed upstream and backported to stable kernel releases. Published as `CVE-2026-145918`.
+
+[Upstream patch](https://git.kernel.org/stable/c/0383a66dabd7aa06237b9b24713c03656abeffe4)
+
 ### Crawl4AI — robots.txt Blind SSRF / Egress Bypass
 
 Reported a blind SSRF in `robots.txt` fetching that bypassed Docker egress restrictions. Fixed in `0.9.4` and published as `GHSA-f77g-77vp-r96v`, `CVE-2026-109239`.
@@ -61,6 +67,12 @@ Reported a blind SSRF in the cache freshness check that bypassed the Docker egre
 Reported a browser context isolation failure in the Docker API server, allowing cookies and site storage to leak between API clients. Fixed in `0.9.6` and published as `GHSA-9xxj-3r64-qw54`, `CVE-2026-145591`.
 
 [Security advisory](https://github.com/unclecode/crawl4ai/security/advisories/GHSA-9xxj-3r64-qw54)
+
+### OpenSSL — QUIC Stream Reassembly Memory Exhaustion
+
+Independently reported a memory exhaustion vulnerability in QUIC stream reassembly, allowing remote denial of service. Fixed upstream and published as `CVE-2026-84785` with shared reporter credit.
+
+[Security advisory](https://openssl-library.org/news/secadv/20261124.txt)
 
 ### Eclipse Ditto — JavaScript Payload Mapper Sandbox Escape
 
@@ -92,13 +104,6 @@ Reported a missing READ authorization check when `condition` and `live-channel-c
 Reported a regex-based deletion bypass in JSON merge patch authorization, allowing unauthorized deletion of restricted Thing fields. Fixed in `3.8.15` and `3.9.9` and published as `GHSA-5hh9-qp4v-6f56`, `CVE-2026-129699`.
 
 [Security advisory](https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-5hh9-qp4v-6f56)
-
-### OpenSSL — QUIC Stream Reassembly Memory Exhaustion
-
-Independently reported a memory exhaustion vulnerability in QUIC stream reassembly, allowing remote denial of service. Fixed upstream and published as `CVE-2026-84785` with shared reporter credit.
-
-[Security advisory](https://openssl-library.org/news/secadv/20261124.txt)
-
 
 ### MCP Rust SDK — OAuth Discovery SSRF Bypass
 
