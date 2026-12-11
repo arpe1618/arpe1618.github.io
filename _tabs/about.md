@@ -50,6 +50,17 @@ Reported a remotely triggerable use-after-free in the KSMBD SMB2 CREATE ACL path
 
 [Upstream patch](https://git.kernel.org/stable/c/0383a66dabd7aa06237b9b24713c03656abeffe4)
 
+### Linux Kernel Xen-netback — Multicast Filter Memory Corruption
+
+Reported a race condition in concurrent multicast filter updates across network queues, allowing a guest to trigger memory corruption and host denial of service. Fixed upstream and published as `CVE-2026-145925` (`XSA-546`)
+
+[Security advisory](https://www.openwall.com/lists/oss-security/2026/12/10/10)
+
+### Linux Kernel Xen-netback — Hash Configuration Host DoS
+
+Reported a stale hash configuration issue in Xen-netback control ring handling, allowing a guest to trigger a kernel BUG and host denial of service. Fixed upstream and published as `CVE-2026-145926` (`XSA-547`)
+[Security advisory](https://www.openwall.com/lists/oss-security/2026/12/10/11)
+
 ### Crawl4AI — robots.txt Blind SSRF / Egress Bypass
 
 Reported a blind SSRF in `robots.txt` fetching that bypassed Docker egress restrictions. Fixed in `0.9.4` and published as `GHSA-f77g-77vp-r96v`, `CVE-2026-109239`.
