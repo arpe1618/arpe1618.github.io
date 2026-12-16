@@ -126,6 +126,10 @@ Identified a bidirectional-control spoofing issue in the pending node pairing UI
 
 ## @ Responsible Disclosure
 
+### LangChain
+
+Received reward from Intigriti(LangChain) bug bounty program for reporting a security vulnerability
+
 ### VTubeStudio
 
 Received reward from DenchiSoft’s bug bounty program for reporting a security vulnerability (2 items)
