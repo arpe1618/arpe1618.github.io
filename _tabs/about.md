@@ -126,6 +126,14 @@ Identified a bidirectional-control spoofing issue in the pending node pairing UI
 
 ## @ Responsible Disclosure
 
+### Nexon
+
+Received reward from 파인더갭(Nexon) bug bounty program for reporting a security vulnerability
+
+### SpaceXSI
+
+Received reward from HackerOne(SpaceXSI) bug bounty program for reporting a security vulnerability
+
 ### LangChain
 
 Received reward from Intigriti(LangChain) bug bounty program for reporting a security vulnerability
